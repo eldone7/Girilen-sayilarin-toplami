@@ -1,0 +1,6 @@
+toplam = 0
+sayi = int(input("Bir sayı giriniz: "))
+while sayi != 0:
+  toplam = toplam + sayi
+  sayi =int(input("Bir sayı daha giriniz: "))
+print("Toplam sayı: ", toplam)
